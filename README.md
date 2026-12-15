@@ -38,6 +38,8 @@ The application also integrates CometChat to provide project-based communication
 ## System Architecture
 
 The frontend communicates with the Ethereum smart contract through Ethers.js and MetaMask. CometChat handles the messaging functionality separately.
+<img width="866" height="1416" alt="image" src="https://github.com/user-attachments/assets/dbbb4757-c366-4ad2-a7e9-15ffc245aeb4" />
+
 
 ## Project Structure
 
