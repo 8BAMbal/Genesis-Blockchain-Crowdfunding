@@ -169,3 +169,14 @@ Please refer to the original repository's licensing terms and obtain permission 
 ## Disclaimer
 
 This is an academic and development project. It uses a local blockchain and test ETH for demonstration. It is not intended for handling real funds.
+
+## Credits and Acknowledgements
+
+The original Genesis project was developed by **Daltonic**.
+
+- Original GitHub Repository: https://github.com/Daltonic/genesis
+- Original Tutorial: https://dev.to/daltonic/how-to-build-an-awesome-web3-crowd-funding-platform-with-react-solidity-and-cometchat-13fg
+
+This repository is based on the original Genesis project. It is maintained as an academic project, with modifications and local development work documented by the repository owner.
+
+All original work remains credited to its respective author.
